@@ -1,6 +1,6 @@
 # awj2021.github.io
 
-Source for my personal page, live at <https://awj2021.github.io/>.
+Source for my personal page, live at <https://profile.wenjie-ai.com/>. Built and served by Cloudflare Pages from this repository; the old awj2021.github.io address redirects here.
 
 Plain HTML and CSS, no build step. `index.html` holds the content, `assets/css/site.css` the styling.
 To preview locally:
