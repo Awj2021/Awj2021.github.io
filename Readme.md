@@ -1,4 +1,10 @@
-Hi, This is source files of my homepage.
+# awj2021.github.io
 
-Welcome to my homepage: [https://awj2021.github.io/](https://awj2021.github.io/)
-And you will find more different and interesting things there.
+Source for my personal page, live at <https://awj2021.github.io/>.
+
+Plain HTML and CSS, no build step. `index.html` holds the content, `assets/css/site.css` the styling.
+To preview locally:
+
+    python3 -m http.server 8000
+
+then open <http://localhost:8000/>.
